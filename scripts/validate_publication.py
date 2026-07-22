@@ -31,7 +31,7 @@ def read_csv(path: Path) -> list[dict[str, str]]:
 
 def main() -> int:
     failures: list[str] = []
-    files = [path for path in ROOT.rglob("*") if path.is_file()]
+    files = [path for path in ROOT.rglob("*") if path.is_file() and ".git" not in path.parts]
     names = {path.relative_to(ROOT).as_posix() for path in files}
     failures.extend(f"missing required file: {name}" for name in sorted(REQUIRED - names))
 
