@@ -1,0 +1,5 @@
+source,sample_sessions,average_engagement_seconds,average_events_per_session,interpretation
+ChatGPT,10,132,2.8,descriptive_only
+Perplexity,2,225,3.5,descriptive_only
+Claude,1,575,6.0,descriptive_only
+

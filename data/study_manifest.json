@@ -1,0 +1,35 @@
+{
+  "artifact_version": "1.0.0",
+  "observation_window": {
+    "start": "2026-01-14",
+    "end": "2026-04-13",
+    "days": 90
+  },
+  "locked_observations": {
+    "ga4_llm_referrals": {
+      "sessions": 13,
+      "users": 12,
+      "approximate_total_site_sessions": 2400
+    },
+    "custom_referrer_event": {
+      "events": 29,
+      "users": 27
+    },
+    "perplexity_citation_audit": {
+      "queries": 10,
+      "product_mentions": 1,
+      "generic_queries": 9,
+      "generic_product_mentions": 0
+    },
+    "web_search_audit": {
+      "queries": 10,
+      "site_appearances": 3
+    }
+  },
+  "public_fixture": {
+    "synthetic_query_templates": 10,
+    "network_calls": 0
+  },
+  "reproduction_status": "aggregate-verifiable; method-demonstrable; not independently replicated"
+}
+

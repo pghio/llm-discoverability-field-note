@@ -1,0 +1,12 @@
+series,metric,unit,count
+ga4_llm_referrals,sessions,sessions,13
+ga4_llm_referrals,users,users,12
+custom_referrer_event,events,events,29
+custom_referrer_event,users,users,27
+perplexity_citation_audit,queries,queries,10
+perplexity_citation_audit,product_mentions,queries_with_product_mention,1
+perplexity_citation_audit,generic_queries,generic_queries,9
+perplexity_citation_audit,generic_product_mentions,generic_queries_with_product_mention,0
+web_search_audit,queries,queries,10
+web_search_audit,site_appearances,queries_with_site_appearance,3
+

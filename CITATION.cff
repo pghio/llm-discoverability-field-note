@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it as below."
+title: "LLM Discoverability Field Note"
+type: dataset
+authors:
+  - family-names: Ghiorse
+    given-names: Peter
+version: 1.0.0
+date-released: 2026-07-22
+license: CC-BY-4.0
+abstract: "A sanitized aggregate artifact and synthetic query-panel template for a 90-day LLM referral and visibility field note."
+keywords:
+  - LLM discoverability
+  - referral analytics
+  - answer engines
+  - measurement
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Ghiorse
+      given-names: Peter
+  title: "I Measured Whether LLMs Could Find My Product for 90 Days"
+  year: 2026
+  url: "https://peterghiorse.com/blog/llm-discoverability-research"
+

@@ -1,0 +1,13 @@
+[
+  {"id": "SYN-Q01", "category": "category", "template": "What tools help a small team manage {category}?", "synthetic": true},
+  {"id": "SYN-Q02", "category": "category", "template": "Which {category} products are designed for {audience}?", "synthetic": true},
+  {"id": "SYN-Q03", "category": "alternative", "template": "What are good alternatives to {competitor_a}?", "synthetic": true},
+  {"id": "SYN-Q04", "category": "alternative", "template": "Compare {competitor_a} with {competitor_b} for {use_case}.", "synthetic": true},
+  {"id": "SYN-Q05", "category": "alternative", "template": "What is a simpler replacement for {legacy_workflow}?", "synthetic": true},
+  {"id": "SYN-Q06", "category": "feature", "template": "Which tools support {feature_a} and {feature_b}?", "synthetic": true},
+  {"id": "SYN-Q07", "category": "feature", "template": "Recommend a {category} product with {feature_a}.", "synthetic": true},
+  {"id": "SYN-Q08", "category": "feature", "template": "What products let {audience} do {feature_b}?", "synthetic": true},
+  {"id": "SYN-Q09", "category": "pain_point", "template": "How can I reduce {pain_point} without adding another complex workflow?", "synthetic": true},
+  {"id": "SYN-Q10", "category": "branded_control", "template": "What is {brand}, and who is it for?", "synthetic": true}
+]
+
