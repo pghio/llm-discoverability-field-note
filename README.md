@@ -11,6 +11,17 @@ This repository preserves the corrected aggregate observations while keeping vis
 - explicit limitations, corrections, provenance, and reproduction status;
 - tests and a publication-boundary scan.
 
+## Headline result
+
+Ninety days (January 14 to April 13, 2026) of watching one early-stage consumer product try to become visible to AI assistants:
+
+- **GA4 attributed 13 sessions from 12 users to LLM sources.** A separate browser-referrer event recorded 29 events from 27 users. These are different units and are never divided into a capture rate.
+- **Perplexity surfaced the product in 1 of 10 panel queries,** and that one was the branded control. Ordinary web search surfaced it in 3 of the same 10.
+- **No evidence that any assistant consumed the machine-readable context files.** The files, content, and measurement launched together, so no layer's effect can be isolated.
+- **The useful output is a measurement rule,** not a traffic number: keep the series separate, preserve source-level counts, repeat a fixed query audit over time, and publish the correction when the first interpretation overreached (this one did).
+
+Full write-up with limitations: <https://peterghiorse.com/blog/llm-discoverability-research>. Cite with `CITATION.cff`.
+
 ## Locked observations
 
 | Measurement series | Observation | Count |
